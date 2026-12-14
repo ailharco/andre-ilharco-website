@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>André Ilharco — Quality, Compliance & Pharmacovigilance, MBA</title>
-<meta name="description" content="André Ilharco — pharmacist with 20+ years in pharmacovigilance quality and compliance, 26 PV system audits, and an MBA from The Lisbon MBA International (Católica | Nova). Open to quality and compliance roles in Lisbon or remote.">
+<meta name="description" content="André Ilharco — pharmacist with 20+ years in pharmacovigilance quality and compliance, 27 PV system audits, and an MBA from The Lisbon MBA International (Católica | Nova). Open to quality and compliance roles in Lisbon or remote.">
 <meta property="og:image" content="andre-ilharco.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@ h3{font-size:24px;line-height:1.3;letter-spacing:-0.02em}
 header{position:sticky;top:0;z-index:20;background:rgba(1,38,36,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent}
 .nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{display:flex;align-items:center;gap:12px;color:var(--white);font-weight:500;font-size:16px;letter-spacing:-0.01em}
-.mark{width:32px;height:32px;border-radius:6px;background:var(--bio);color:var(--deep);display:grid;place-items:center;font-size:12px;font-weight:500;letter-spacing:.04em}
+.mark{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 18%;display:block;flex:none;background:var(--kelp);box-shadow:0 0 0 1px rgba(203,255,252,.35)}
 .links{display:flex;gap:24px}
 .links a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--silver);transition:color .2s}
 .links a:hover{color:var(--white)}
@@ -64,11 +64,13 @@ section[id]{scroll-margin-top:40px}
 .hero h1 em{font-style:normal;color:var(--phosphor)}
 .lead{font-size:20px;line-height:1.4;color:var(--silver);max-width:600px;margin-top:32px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:48px}
-.portrait{position:relative;aspect-ratio:1/1.04;max-width:520px;width:100%;justify-self:end}
-.portrait canvas{position:absolute;inset:-22%;width:144%;height:144%;pointer-events:none}
-.portrait figure{position:absolute;inset:12%;border-radius:16px;overflow:hidden;background:var(--kelp)}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
-.portrait figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(1,29,28,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:6px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--mist)}
+.globe{position:relative;max-width:580px;width:100%;justify-self:end;margin:0}
+.globe canvas{display:block;width:100%;aspect-ratio:1/1;cursor:grab;touch-action:pan-y}
+.globe canvas:active{cursor:grabbing}
+.globe figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px;padding:12px 14px;border-radius:6px;background:rgba(1,29,28,.82);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--mist)}
+.globe figcaption .k{display:inline-flex;align-items:center;gap:8px}
+.globe figcaption .k i{width:8px;height:8px;border-radius:50%;background:#fad1ff;box-shadow:0 0 10px #fad1ff;display:block}
+.globe figcaption .h{color:var(--silver)}
 
 /* Stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:120px}
@@ -124,6 +126,9 @@ section[id]{scroll-margin-top:40px}
 .edu{min-height:280px;display:flex;flex-direction:column}
 .edu h3{font-size:36px;line-height:1;letter-spacing:-0.03em;margin-bottom:auto;padding-bottom:40px}
 .edu p{font-size:14px;color:var(--silver)}
+.edu p.hl{color:var(--phosphor);font-size:15px;margin-bottom:8px}
+.mba{margin-top:20px}
+.mba h3{margin-bottom:24px}
 
 /* Credentials */
 .row{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-top:1px solid var(--line);font-size:15px;color:var(--mist)}
@@ -142,7 +147,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
 @media (max-width:1024px){
   .wrap{padding:0 28px}
   .hero-grid{grid-template-columns:1fr;min-height:0;gap:40px}
-  .portrait{justify-self:center;max-width:440px}
+  .globe{justify-self:center;max-width:480px}
   .hero h1{font-size:64px}
   h2{font-size:44px}
   .stats{grid-template-columns:repeat(2,1fr);gap:40px 20px}
@@ -172,7 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
 
 <header>
   <div class="wrap nav">
-    <a href="#top" class="logo"><span class="mark">AI</span><span class="name">André Ilharco</span></a>
+    <a href="#top" class="logo"><img class="mark" src="andre-ilharco.jpg" alt="" width="36" height="36"><span class="name">André Ilharco</span></a>
     <nav class="links" aria-label="Primary">
       <a href="#about" data-i18n="nav1">About</a>
       <a href="#expertise" data-i18n="nav2">Expertise</a>
@@ -204,18 +209,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
           <a class="btn kelp" href="https://www.linkedin.com/in/andre-ilharco/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
-      <div class="portrait">
-        <canvas id="orb" aria-hidden="true"></canvas>
-        <figure>
-          <img src="andre-ilharco.jpg" alt="Portrait of André Ilharco" width="900" height="924">
-          <figcaption><span>André Ilharco</span><span>Lisbon · PT</span></figcaption>
-        </figure>
-      </div>
+      <figure class="globe">
+        <canvas id="orb" role="img" aria-label="Rotating globe marking audit locations: Lisbon, Madrid, Mexico City, São Paulo, Philadelphia, the UK, Turkey, Austria and Australia"></canvas>
+        <figcaption><span class="k"><i></i><span data-i18n="mapK">Audit locations · 9 countries</span></span><span class="h" data-i18n="mapH">Drag to rotate</span></figcaption>
+      </figure>
     </div>
 
     <div class="wrap stats">
-      <div class="stat"><b>26</b><span data-i18n="s1">PV system audits at Yäbulu, 2007–2025</span></div>
-      <div class="stat"><b>8</b><span data-i18n="s2">countries audited across a career, from Mexico to Australia</span></div>
+      <div class="stat"><b>27</b><span data-i18n="s1">PV system audits at Yäbulu, 2007–2025</span></div>
+      <div class="stat"><b>9</b><span data-i18n="s2">countries audited across a career, from Mexico to Australia</span></div>
       <div class="stat"><b>20+</b><span data-i18n="s3">years in pharmacovigilance, since 2004</span></div>
       <div class="stat"><b>5+</b><span data-i18n="s4">industry courses and conferences as a speaker</span></div>
     </div>
@@ -229,9 +231,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
           <h2 data-i18n="aboutH">Building safety systems that hold up under inspection.</h2>
         </div>
         <div data-i18n="aboutP">
-          <p>A career in drug safety that began in 2004, processing case reports at Vigilex in Rotterdam. From 2007 to March 2026, André led pharmacovigilance at Yäbulu Advisory in Lisbon, serving marketing authorisation holders across Portugal, Spain and further afield.</p>
-          <p>Quality and compliance ran through all of it: Local Qualified Person for Pharmacovigilance, 26 PV system audits at Yäbulu, support during an MHRA inspection, and the SOPs that kept clients' operations aligned with regulation.</p>
-          <p>In 2026, André completed The Lisbon MBA International (Católica | Nova), including the MIT Sloan Summer Immersion in Boston. The next step: a quality and compliance role that combines regulatory rigour with strategy and leadership, in Lisbon or remote.</p>
+          <p>Drug safety has been my field since 2004, starting with case processing at Vigilex in Rotterdam. From 2007 to March 2026, I led pharmacovigilance at Yäbulu Advisory in Lisbon, serving marketing authorisation holders across Portugal, Spain and further afield.</p>
+          <p>Quality and compliance ran through all of my work: Local Qualified Person for Pharmacovigilance, 27 PV system audits at Yäbulu, support during an MHRA inspection, and the SOPs that kept clients' operations aligned with regulation.</p>
+          <p>December 2026 brought graduation from The Lisbon MBA International (Católica | Nova), which included the MIT Sloan Entrepreneurship &amp; Innovation Immersion Program in Cambridge, MA. What comes next: a quality and compliance role that combines regulatory rigour with strategy and leadership, in Lisbon or remote.</p>
         </div>
       </div>
     </div>
@@ -253,10 +255,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
 
   <section id="audits">
     <div class="wrap">
-      <div class="sec-head"><div><span class="label" data-i18n="audEy">Audit record</span><h2 data-i18n="audH">26 PV system audits, 2007–2025.</h2></div></div>
+      <div class="sec-head"><div><span class="label" data-i18n="audEy">Audit record</span><h2 data-i18n="audH">27 PV system audits, 2007–2025.</h2></div></div>
       <div class="grid3 split" data-i18n="audSplit">
         <div class="card"><b>6</b><h3>Lead Auditor</h3><p>Full system and follow-up audits, including an on-site audit in Mexico and a remote audit of a US company.</p></div>
-        <div class="card"><b>17</b><h3>Auditor</h3><p>Audit team member on PV system, partner, vendor and due-diligence audits.</p></div>
+        <div class="card"><b>18</b><h3>Auditor</h3><p>Audit team member on PV system, partner, vendor and due-diligence audits.</p></div>
         <div class="card"><b>3</b><h3>Auditee representative</h3><p>Local PV representative for a client under audit, and QPPV for Yäbulu when audited as a PV service provider.</p></div>
       </div>
       <div class="audit-grid">
@@ -283,13 +285,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
             <div><i style="height:40%"></i><span>2024</span></div>
             <div><i style="height:20%"></i><span>2025</span></div>
           </div>
-          <p class="note" data-i18n="audNote">Audits at Yäbulu Advisory only; 6+ earlier audits at Vigilex (2005–2006) took place in Portugal, Spain, Turkey, Austria, the USA and Australia.</p>
+          <p class="note" data-i18n="audNote">Yäbulu Advisory audits with a recorded date; one further on-site audit in São Paulo, Brazil (year not recorded) is not charted. 6+ earlier audits at Vigilex (2005–2006) took place in Portugal, Spain, Turkey, Austria, the USA and Australia.</p>
         </div>
         <div class="card" data-i18n="audTypes">
           <h3>Audit types</h3>
           <div class="tags" style="margin-top:24px"><span>Full PV system audits</span><span>Follow-up &amp; CAPA reviews</span><span>SDEA partner audits</span><span>PV vendor &amp; CRO audits</span><span>Literature monitoring providers</span><span>Pre-transfer due diligence</span><span>Remote audits since 2020</span></div>
           <p class="sub">Auditee locations</p>
-          <div class="tags"><span>Portugal</span><span>Spain</span><span>Mexico</span><span>USA · remote</span><span>UK · remote</span></div>
+          <div class="tags"><span>Portugal</span><span>Spain</span><span>Mexico</span><span>Brazil</span><span>USA · on-site &amp; remote</span><span>UK · remote</span></div>
         </div>
       </div>
     </div>
@@ -313,7 +315,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
           <ul>
             <li>Led pharmacovigilance operations for pharmaceutical companies across Portugal, Spain and internationally, with operational responsibility for the business.</li>
             <li>Served as Local Qualified Person for Pharmacovigilance (LQPPV) and deputy for multiple marketing authorisation holders, keeping them compliant with GVP.</li>
-            <li>Took part in 26 PV system audits (6 as Lead Auditor, 17 as Auditor, 3 as auditee representative) in Portugal, Spain and Mexico, plus remote audits of companies in the USA and the UK.</li>
+            <li>Took part in 27 PV system audits (6 as Lead Auditor, 18 as Auditor, 3 as auditee representative) in Portugal, Spain, Mexico and Brazil, plus remote audits of companies in the USA and the UK.</li>
             <li>Authored and reviewed PSURs/PADERs, Risk Management Plans, Clinical Expert Reports and Company Core Safety Information.</li>
             <li>Managed client accounts end-to-end, oversaw adverse event management and EudraVigilance/ICSR submissions, and led literature monitoring and signal detection.</li>
             <li>Designed and delivered PV training; wrote and reviewed SOPs.</li>
@@ -351,9 +353,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
     <div class="wrap">
       <div class="sec-head"><div><span class="label" data-i18n="eduEy">Education</span><h2 data-i18n="eduH">A scientist, now a manager too.</h2></div></div>
       <div class="grid3" data-i18n="edu">
-        <div class="card edu"><span class="label">2026</span><h3>The Lisbon MBA International</h3><p>Católica Lisbon | Nova SBE · Lisbon, Portugal</p></div>
-        <div class="card edu"><span class="label">2026</span><h3>Summer Immersion Certificate</h3><p>MIT Sloan School of Management · Boston, USA</p></div>
+        <div class="card edu"><span class="label">Dec 2026</span><h3>The Lisbon MBA International</h3><p>Católica Lisbon | Nova SBE · Lisbon, Portugal</p></div>
+        <div class="card edu"><span class="label">Jun 2026</span><h3>Entrepreneurship &amp; Innovation Immersion Program</h3><p>MIT Sloan School of Management · Cambridge, MA, USA</p></div>
         <div class="card edu"><span class="label">2022</span><h3>MSc in Pharmaceutical Sciences</h3><p>Faculdade de Farmácia, Universidade de Lisboa · coursework completed 2005</p></div>
+      </div>
+      <div class="card mba" data-i18n="mba">
+        <h3>MBA coursework highlights</h3>
+        <div class="tags"><span>Strategy and Value Creation</span><span>Processes and Operations Management</span><span>Designing High-Performance Organizations: Efficiency, Resilience &amp; AI</span><span>Negotiation</span><span>Consulting Applied Project</span><span>Entrepreneurship</span><span>LEAD Leadership programme</span></div>
       </div>
     </div>
   </section>
@@ -396,32 +402,65 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;padding:32px 48
 <footer><div class="wrap"><span data-i18n="foot">© 2026 André Ilharco · Lisbon, Portugal</span><span>Quality · Compliance · Pharmacovigilance</span></div></footer>
 
 <script>
-/* Particle orb behind the portrait */
+/* Dotted world globe with audit locations.
+   LAND: one bit per point of a 12,000-point Fibonacci sphere (1 = land), sampled from Natural Earth 1:110m land. */
 (function(){
   const c = document.getElementById('orb'); if(!c) return;
   const ctx = c.getContext('2d');
-  const N = 900, pts = [];
-  for(let i=0;i<N;i++){ const y = 1 - (i/(N-1))*2, r = Math.sqrt(1-y*y), t = i*2.399963; pts.push([Math.cos(t)*r, y, Math.sin(t)*r]); }
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let a = 0;
-  function size(){ const d = devicePixelRatio||1; c.width = c.clientWidth*d; c.height = c.clientHeight*d; }
-  function draw(){
-    const w = c.width, h = c.height, R = Math.min(w,h)*0.46, cx = w/2, cy = h/2, d = devicePixelRatio||1;
-    ctx.clearRect(0,0,w,h);
-    const ca = Math.cos(a), sa = Math.sin(a), tilt = 0.35, ct = Math.cos(tilt), st = Math.sin(tilt);
-    for(const [x,y,z] of pts){
-      const x1 = x*ca - z*sa, z1 = x*sa + z*ca;
-      const y2 = y*ct - z1*st, z2 = y*st + z1*ct;
-      const depth = (z2+1)/2;
-      const edge = Math.abs(x1);
-      const col = edge > .82 ? `rgba(250,209,255,${.25+depth*.6})` : depth > .7 ? `rgba(237,255,254,${.3+depth*.6})` : `rgba(0,190,180,${.15+depth*.55})`;
-      ctx.fillStyle = col;
-      ctx.beginPath(); ctx.arc(cx + x1*R, cy + y2*R, (0.6+depth*1.4)*d, 0, 6.283); ctx.fill();
-    }
-    a += 0.0025;
-    if(!still) requestAnimationFrame(draw);
+  const LAND = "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";
+  const bits = atob(LAND), N = 12000, land = [], sea = [];
+  for(let i=0;i<N;i++){
+    const y = 1-(i/(N-1))*2, r = Math.sqrt(1-y*y), t = i*2.399963, p = [Math.cos(t)*r, y, Math.sin(t)*r];
+    if(bits.charCodeAt(i>>3) & (1<<(i&7))) land.push(p); else if(i%9===0) sea.push(p);
   }
-  size(); addEventListener('resize', size); draw();
+  /* Audit locations (lat, lon). City where the audit history names one; country otherwise. */
+  const PLACES = [
+    [38.72,-9.14,'Lisbon','Lisboa',-1,10], [40.42,-3.70,'Madrid','Madrid',1,-10], [19.40,-99.25,'Mexico City','Cidade do México',1], [-23.55,-46.63,'São Paulo','São Paulo',1],
+    [39.95,-75.17,'Philadelphia','Filadélfia',1], [52.5,-1.6,'UK','Reino Unido',-1], [39.0,35.0,'Turkey','Turquia',1],
+    [47.6,14.5,'Austria','Áustria',1], [-25.5,134.0,'Australia','Austrália',1]
+  ].map(([la,lo,en,pt,side,dy=0]) => { const A = la*Math.PI/180, B = lo*Math.PI/180; return {p:[Math.cos(A)*Math.sin(B), Math.sin(A), Math.cos(A)*Math.cos(B)], en, pt, side, dy}; });
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let rot = 35*Math.PI/180, drag = null; /* longitude facing the viewer = -rot */
+  const tilt = 0.38, ct = Math.cos(tilt), st = Math.sin(tilt);
+  function size(){ const d = devicePixelRatio||1; c.width = c.clientWidth*d; c.height = c.clientHeight*d; if(still) draw(); }
+  function proj([x,y,z], ca, sa){ const x1 = x*ca + z*sa, z1 = -x*sa + z*ca; return [x1, y*ct - z1*st, y*st + z1*ct]; }
+  function draw(now){
+    const w = c.width, h = c.height, d = devicePixelRatio||1, R = Math.min(w,h)*0.43, cx = w/2, cy = h/2;
+    ctx.clearRect(0,0,w,h);
+    const glow = ctx.createRadialGradient(cx, cy, R*.2, cx, cy, R*1.18);
+    glow.addColorStop(0,'rgba(0,130,124,.16)'); glow.addColorStop(.8,'rgba(0,130,124,.06)'); glow.addColorStop(1,'rgba(0,130,124,0)');
+    ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(cx, cy, R*1.18, 0, 6.283); ctx.fill();
+    ctx.strokeStyle = 'rgba(203,255,252,.14)'; ctx.lineWidth = d; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.283); ctx.stroke();
+    const ca = Math.cos(rot), sa = Math.sin(rot);
+    for(const q of sea){ const [x,y,z] = proj(q,ca,sa); if(z < 0) continue; ctx.fillStyle = `rgba(0,190,180,${.05+z*.12})`; ctx.fillRect(cx+x*R-.5*d, cy-y*R-.5*d, d, d); }
+    for(const q of land){
+      const [x,y,z] = proj(q,ca,sa);
+      if(z < -0.05){ ctx.fillStyle = 'rgba(0,190,180,.07)'; ctx.fillRect(cx+x*R-.5*d, cy-y*R-.5*d, d, d); continue; }
+      const k = Math.max(0,z), rim = Math.sqrt(x*x+y*y);
+      ctx.fillStyle = rim > .9 ? `rgba(250,209,255,${.35+k*.5})` : `rgba(${Math.round(60+k*177)},${Math.round(210+k*45)},${Math.round(200+k*54)},${.35+k*.6})`;
+      ctx.beginPath(); ctx.arc(cx+x*R, cy-y*R, (0.7+k*0.9)*d, 0, 6.283); ctx.fill();
+    }
+    const pt = document.documentElement.lang === 'pt', pulse = ((now||0)/1800) % 1;
+    ctx.font = `500 ${10*d}px Inter, system-ui, sans-serif`; ctx.textBaseline = 'middle';
+    for(const m of PLACES){
+      const [x,y,z] = proj(m.p,ca,sa); if(z < 0.05) continue;
+      const X = cx+x*R, Y = cy-y*R, a = Math.min(1,(z-.05)*4);
+      ctx.strokeStyle = `rgba(250,209,255,${a*(1-pulse)*.9})`; ctx.lineWidth = 1.2*d;
+      ctx.beginPath(); ctx.arc(X, Y, (4+pulse*14)*d, 0, 6.283); ctx.stroke();
+      ctx.fillStyle = `rgba(250,209,255,${a})`; ctx.shadowColor = '#fad1ff'; ctx.shadowBlur = 12*d;
+      ctx.beginPath(); ctx.arc(X, Y, 3.6*d, 0, 6.283); ctx.fill(); ctx.shadowBlur = 0;
+      if(z < 0.3) continue; /* label only when facing the viewer */
+      const label = (pt ? m.pt : m.en).toUpperCase(), left = m.side < 0 || x > .6, tw = ctx.measureText(label).width;
+      const lx = left ? X - 10*d - tw - 8*d : X + 10*d;
+      ctx.fillStyle = `rgba(1,29,28,${a*.78})`; const LY = Y + m.dy*d; ctx.fillRect(lx, LY-9*d, tw+8*d, 18*d);
+      ctx.fillStyle = `rgba(237,255,254,${a})`; ctx.fillText(label, lx+4*d, LY);
+    }
+    if(!still){ if(!drag) rot += 0.0016; requestAnimationFrame(draw); }
+  }
+  c.addEventListener('pointerdown', e => { drag = {x:e.clientX, r:rot}; c.setPointerCapture(e.pointerId); });
+  c.addEventListener('pointermove', e => { if(!drag) return; rot = drag.r + (e.clientX-drag.x)/c.clientWidth*3.2; if(still) draw(); });
+  ['pointerup','pointercancel'].forEach(t => c.addEventListener(t, () => { drag = null; }));
+  size(); addEventListener('resize', size); if(!still) requestAnimationFrame(draw);
 })();
 
 /* Language switch */
@@ -437,9 +476,9 @@ const PT = {
   s3:"anos em farmacovigilância, desde 2004",
   s4:"cursos e conferências do setor como orador",
   aboutEy:"Sobre", aboutH:"Sistemas de segurança preparados para qualquer inspeção.",
-  aboutP:`<p>Um percurso na segurança do medicamento que começou em 2004, no processamento de casos na Vigilex, em Roterdão. De 2007 a março de 2026, André liderou a farmacovigilância na Yäbulu Advisory, em Lisboa, ao serviço de titulares de AIM em Portugal, Espanha e noutros mercados.</p>
-<p>A qualidade e o compliance estiveram sempre no centro: Responsável Local pela Farmacovigilância, 26 auditorias a sistemas de FV na Yäbulu, apoio a uma inspeção da MHRA e redação dos SOP que mantinham as operações dos clientes alinhadas com a regulamentação.</p>
-<p>Em 2026, André concluiu o The Lisbon MBA International (Católica | Nova), incluindo a Summer Immersion na MIT Sloan, em Boston. O próximo passo: uma função em qualidade e compliance que junte o rigor regulamentar à estratégia e à liderança, em Lisboa ou em regime remoto.</p>`,
+  aboutP:`<p>Trabalho em segurança do medicamento desde 2004, quando comecei no processamento de casos na Vigilex, em Roterdão. De 2007 a março de 2026, liderei a farmacovigilância na Yäbulu Advisory, em Lisboa, ao serviço de titulares de AIM em Portugal, Espanha e noutros mercados.</p>
+<p>A qualidade e o compliance estiveram sempre no centro do meu trabalho: Responsável Local pela Farmacovigilância, 27 auditorias a sistemas de FV na Yäbulu, apoio a uma inspeção da MHRA e redação dos SOP que mantinham as operações dos clientes alinhadas com a regulamentação.</p>
+<p>Em dezembro de 2026, concluí o The Lisbon MBA International (Católica | Nova), que incluiu o Entrepreneurship &amp; Innovation Immersion Program na MIT Sloan, em Cambridge (EUA). O próximo passo: uma função em qualidade e compliance que junte o rigor regulamentar à estratégia e à liderança, em Lisboa ou em regime remoto.</p>`,
   expEy:"Competências", expH:"Áreas de especialização.",
   caps:`<div class="card feat"><div class="top"><span class="num">01</span></div><h3>Auditorias e inspeções</h3><p>Auditor principal em auditorias a sistemas de FV e preparação para inspeções, com experiência direta numa inspeção da MHRA.</p></div>
 <div class="card feat"><div class="top"><span class="num">02</span></div><h3>Sistemas de qualidade e SOP</h3><p>Redação e revisão de SOP e procedimentos que mantêm as operações alinhadas com a regulamentação. Sigma Yellow Belt (Merck).</p></div>
@@ -447,21 +486,21 @@ const PT = {
 <div class="card feat"><div class="top"><span class="num">04</span></div><h3>Proteção de dados e cibersegurança</h3><p>Formação certificada como DPO e responsável de cibersegurança, aplicada aos dados de segurança e às operações de FV.</p></div>
 <div class="card feat"><div class="top"><span class="num">05</span></div><h3>Relatórios agregados</h3><p>PSUR, PADER, planos de gestão do risco, relatórios de peritos clínicos e CCSI.</p></div>
 <div class="card feat"><div class="top"><span class="num">06</span></div><h3>Sinais e gestão de casos</h3><p>Deteção de sinais com o EVDAS, codificação MedDRA, monitorização da literatura e submissão de ICSR à EudraVigilance.</p></div>`,
-  audEy:"Registo de auditorias", audH:"26 auditorias a sistemas de FV, 2007–2025.",
+  audEy:"Registo de auditorias", audH:"27 auditorias a sistemas de FV, 2007–2025.",
   audSplit:`<div class="card"><b>6</b><h3>Auditor principal</h3><p>Auditorias completas ao sistema e de seguimento, incluindo uma auditoria presencial no México e uma auditoria remota a uma empresa dos EUA.</p></div>
-<div class="card"><b>17</b><h3>Auditor</h3><p>Membro da equipa auditora em auditorias a sistemas de FV, parceiros, fornecedores e due diligence.</p></div>
+<div class="card"><b>18</b><h3>Auditor</h3><p>Membro da equipa auditora em auditorias a sistemas de FV, parceiros, fornecedores e due diligence.</p></div>
 <div class="card"><b>3</b><h3>Representante do auditado</h3><p>Representante local de FV de um cliente auditado e PQRFV da Yäbulu quando auditada como prestadora de serviços de FV.</p></div>`,
   audYear:"Auditorias por ano",
-  audNote:"Apenas auditorias na Yäbulu Advisory; mais de 6 auditorias anteriores na Vigilex (2005–2006) decorreram em Portugal, Espanha, Turquia, Áustria, EUA e Austrália.",
+  audNote:"Auditorias na Yäbulu Advisory com data registada; uma auditoria presencial adicional em São Paulo, Brasil (ano não registado), não consta do gráfico. Mais de 6 auditorias anteriores na Vigilex (2005–2006) decorreram em Portugal, Espanha, Turquia, Áustria, EUA e Austrália.",
   audTypes:`<h3>Tipos de auditoria</h3>
 <div class="tags" style="margin-top:24px"><span>Auditorias completas ao sistema de FV</span><span>Seguimento e revisão de CAPA</span><span>Parceiros com SDEA</span><span>Fornecedores de FV e CRO</span><span>Prestadores de monitorização da literatura</span><span>Due diligence pré-transferência</span><span>Auditorias remotas desde 2020</span></div>
 <p class="sub">Localização dos auditados</p>
-<div class="tags"><span>Portugal</span><span>Espanha</span><span>México</span><span>EUA · remota</span><span>Reino Unido · remota</span></div>`,
+<div class="tags"><span>Portugal</span><span>Espanha</span><span>México</span><span>Brasil</span><span>EUA · presencial e remota</span><span>Reino Unido · remota</span></div>`,
   jobEy:"Experiência", jobH:"Duas décadas, uma disciplina.", li:"Perfil completo no LinkedIn",
   job1:`<div><span class="when">jan 2007 – mar 2026 · Lisboa, Portugal</span><h3>Manager / Diretor, Serviços de Farmacovigilância</h3><span class="org">Yäbulu Advisory</span><br><span class="tag">Fundador e diretor</span></div>
 <ul><li>Liderança das operações de farmacovigilância de empresas farmacêuticas em Portugal, Espanha e a nível internacional, com responsabilidade operacional pela empresa.</li>
 <li>Responsável Local pela Farmacovigilância (LQPPV) e substituto para vários titulares de AIM, garantindo a conformidade com as GVP.</li>
-<li>Participação em 26 auditorias a sistemas de FV (6 como auditor principal, 17 como auditor, 3 como representante do auditado) em Portugal, Espanha e México, e auditorias remotas a empresas nos EUA e no Reino Unido.</li>
+<li>Participação em 27 auditorias a sistemas de FV (6 como auditor principal, 18 como auditor, 3 como representante do auditado) em Portugal, Espanha, México e Brasil, e auditorias remotas a empresas nos EUA e no Reino Unido.</li>
 <li>Redação e revisão de PSUR/PADER, planos de gestão do risco, relatórios de peritos clínicos e CCSI.</li>
 <li>Gestão de contas de clientes de ponta a ponta, supervisão da gestão de eventos adversos e das submissões de ICSR à EudraVigilance, e liderança da monitorização da literatura e da deteção de sinais.</li>
 <li>Conceção e realização de ações de formação em farmacovigilância; redação e revisão de SOP.</li></ul>`,
@@ -473,8 +512,11 @@ const PT = {
   job3:`<div><span class="when">set 2004 – nov 2004 · Roterdão, Países Baixos</span><h3>Safety Data Entry Specialist</h3><span class="org">Vigilex B.V.</span><br><span class="tag">Estágio</span></div>
 <ul><li>Processamento de relatórios de casos individuais de segurança: introdução de dados, redação de narrativas, controlo de qualidade e revisão científica.</li></ul>`,
   eduEy:"Formação", eduH:"Cientista e, agora, também gestor.",
-  edu:`<div class="card edu"><span class="label">2026</span><h3>The Lisbon MBA International</h3><p>Católica Lisbon | Nova SBE · Lisboa, Portugal</p></div>
-<div class="card edu"><span class="label">2026</span><h3>Certificado Summer Immersion</h3><p>MIT Sloan School of Management · Boston, EUA</p></div>
+  mapK:"Locais de auditoria · 9 países", mapH:"Arraste para rodar",
+  mba:`<h3>Destaques do programa do MBA</h3>
+<div class="tags"><span>Strategy and Value Creation</span><span>Processes and Operations Management</span><span>Designing High-Performance Organizations: Efficiency, Resilience &amp; AI</span><span>Negotiation</span><span>Consulting Applied Project</span><span>Entrepreneurship</span><span>Programa de liderança LEAD</span></div>`,
+  edu:`<div class="card edu"><span class="label">dez 2026</span><h3>The Lisbon MBA International</h3><p>Católica Lisbon | Nova SBE · Lisboa, Portugal</p></div>
+<div class="card edu"><span class="label">jun 2026</span><h3>Entrepreneurship &amp; Innovation Immersion Program</h3><p>MIT Sloan School of Management · Cambridge, MA, EUA</p></div>
 <div class="card edu"><span class="label">2022</span><h3>Mestrado em Ciências Farmacêuticas</h3><p>Faculdade de Farmácia, Universidade de Lisboa · parte curricular concluída em 2005</p></div>`,
   certs:`<h3>Certificações</h3>
 <div class="row"><span>Auditorias e Inspeções Avançadas em FV, DIA</span><span>2025</span></div>
